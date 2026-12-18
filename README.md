@@ -1,7 +1,8 @@
 # 大乔 · 01 · 彩色丝印艺术 PCB 卡片（这个是视频效果的版本 我也没拿到实物）
 
 **📮 作者联系**<br>
-抖音：`92363343039`　｜　邮箱：<lin210934@gmail.com>
+抖音：`92363343039`　｜　邮箱：<lin210934@gmail.com><br>
+GitHub：<https://github.com/lin210934-lab>　｜　Gitee：<https://gitee.com/phoenix_123>
 
 <img src="预览/抖音二维码.png" width="130" alt="抖音号 92363343039 二维码">
 
